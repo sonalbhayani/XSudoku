@@ -121,7 +121,7 @@ function App() {
     <div className="sudoku-container bg-white p-3 rounded">
       <h1 className='text-2xl font-bold'>Sudoku Validator</h1>
 
-      <p>Enter numbers from 1 to 9 and validate your Sudoku board.</p>
+      <p>Enter numbers 1-9 and validate the board.</p>
 
       <div className="board">
         {board.map((row, rowIndex) =>
